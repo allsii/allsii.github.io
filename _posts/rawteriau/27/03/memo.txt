@@ -1,0 +1,10 @@
+인물: 27 렉스 (공룡 / 남)
+연령: 03 아동 (6~12세)
+경로: _posts/rawteriau/27/03/
+파일명: {E}{R}.png  (E=감정·상황 3자리, R=1~3)
+  예) 1001.png = 기본(100) R1
+      2022.png = 울음(202) R2
+링크: https://raw.githubusercontent.com/allsii/allsii.github.io/main/_posts/rawteriau/27/03/{E}{R}.png
+
+이 폴더에는 27 렉스의 아동(6~12세) 이미지만 넣습니다.
+E 코드 전체는 _posts/rawteriau/README.md 참고.
